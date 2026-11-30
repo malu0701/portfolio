@@ -1,0 +1,162 @@
+.lotipa-services {
+  padding-block: clamp(72px, 8vw, 128px);
+  scroll-margin-top: var(--site-nav-offset, 100px);
+  background: #fff;
+  color: #1d1d1d;
+  color-scheme: light;
+}
+
+.lotipa-services :is(h2, h3, p) { margin: 0; }
+
+.lotipa-services .lotipa-services-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: clamp(36px, 5vw, 72px);
+}
+
+.lotipa-services .lotipa-services-heading h2 {
+  font-size: clamp(36px, 4.8vw, 68px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -.045em;
+}
+
+.lotipa-services .lotipa-services-heading > p {
+  color: #535353;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.lotipa-services .lotipa-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  border-block: 1px solid #c2c2c2;
+}
+
+.lotipa-services .lotipa-services-card {
+  min-width: 0;
+  padding: 30px clamp(18px, 2.3vw, 36px) 34px;
+  border-inline-start: 1px solid #c2c2c2;
+}
+
+.lotipa-services .lotipa-services-card:first-child { border-inline-start: 0; }
+
+.lotipa-services .lotipa-services-card > summary {
+  display: block;
+  min-height: 100px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.lotipa-services .lotipa-services-card > summary::-webkit-details-marker { display: none; }
+.lotipa-services .lotipa-services-card > summary::marker { content: ''; }
+.lotipa-services .lotipa-services-card > summary:focus-visible { outline: 2px solid #1d1d1d; outline-offset: 8px; }
+
+.lotipa-services .lotipa-services-card h3 {
+  font: inherit;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.lotipa-services .lotipa-services-label {
+  display: block;
+  margin-bottom: 28px;
+  color: #535353;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: .025em;
+}
+
+.lotipa-services .lotipa-services-card-title {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -.045em;
+}
+
+.lotipa-services .lotipa-services-plus {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin-top: 6px;
+  transition: transform .25s ease;
+}
+
+.lotipa-services .lotipa-services-card[open] .lotipa-services-plus { transform: rotate(45deg); }
+
+.lotipa-services .lotipa-services-content {
+  padding-top: 28px;
+  color: #535353;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.lotipa-services .lotipa-services-skills {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #c2c2c2;
+}
+
+.lotipa-services .lotipa-services-skills > span {
+  display: block;
+  margin-bottom: 8px;
+  color: #535353;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.lotipa-services .lotipa-services-skills > p { color: #1d1d1d; }
+
+.lotipa-services .lotipa-services-tools {
+  display: flex;
+  align-items: baseline;
+  gap: clamp(20px, 5vw, 76px);
+  margin-top: 30px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.lotipa-services .lotipa-services-tools > p { flex: none; color: #535353; font-size: 14px; }
+.lotipa-services .lotipa-services-tools ul { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0; padding: 0; list-style: none; }
+
+@media (max-width: 999px) {
+  .lotipa-services .lotipa-services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lotipa-services .lotipa-services-card:nth-child(odd) { border-inline-start: 0; }
+  .lotipa-services .lotipa-services-card:nth-child(n + 3) { border-top: 1px solid #c2c2c2; }
+}
+
+@media (max-width: 600px) {
+  .lotipa-services .lotipa-services-heading { display: block; margin-bottom: 32px; }
+  .lotipa-services .lotipa-services-heading > p { margin-top: 20px; }
+  .lotipa-services .lotipa-services-grid { grid-template-columns: minmax(0, 1fr); }
+  .lotipa-services .lotipa-services-card { padding: 26px 0 28px; border-inline-start: 0; }
+  .lotipa-services .lotipa-services-card + .lotipa-services-card { border-top: 1px solid #c2c2c2; }
+  .lotipa-services .lotipa-services-card > summary { min-height: 82px; }
+  .lotipa-services .lotipa-services-label { margin-bottom: 18px; }
+  .lotipa-services .lotipa-services-content { padding-top: 22px; }
+  .lotipa-services .lotipa-services-tools { align-items: start; flex-direction: column; gap: 12px; }
+  .lotipa-services .lotipa-services-tools ul { gap: 8px 20px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lotipa-services .lotipa-services-card[open] .lotipa-services-content { animation: lotipa-services-reveal .7s cubic-bezier(.2, .7, .3, 1) both; }
+}
+
+@keyframes lotipa-services-reveal {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lotipa-services .lotipa-services-plus { transition: none; }
+  .lotipa-services .lotipa-services-content { animation: none; }
+}

@@ -1,0 +1,10 @@
+.material-star {
+  display: inline-block;
+  flex: none;
+  width: var(--material-star-size, 56px);
+  height: var(--material-star-size, 56px);
+  vertical-align: middle;
+  background-image: url('/images/material-stars-transparent.png');
+  background-repeat: no-repeat;
+  pointer-events: none;
+}

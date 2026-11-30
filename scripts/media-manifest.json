@@ -1,0 +1,516 @@
+{
+  "source": "https://malu-design-portfolio-2026.active-stone-7268.chatgpt.site/",
+  "files": [
+    {
+      "path": "public/favicon.svg",
+      "size": 687,
+      "sha": "13bbf9f31b7da58bf2ec4f2de2913b355b645c74"
+    },
+    {
+      "path": "public/fonts/lotipa/lowtype-sans.woff2",
+      "size": 10056,
+      "sha": "ad2384e5b431168e31557d2cbc0802e797cfb355"
+    },
+    {
+      "path": "public/fonts/lotipa/pp-neue-montreal-bold.woff2",
+      "size": 53672,
+      "sha": "b4d17236ccd509be7811ce6b03a23c88aeb4e65e"
+    },
+    {
+      "path": "public/fonts/lotipa/pp-neue-montreal-book.woff2",
+      "size": 50840,
+      "sha": "7cb27bc3ad364ef9cb2ea8905d1884fdca099bb7"
+    },
+    {
+      "path": "public/fonts/OFL-NotoSansSC.txt",
+      "size": 4388,
+      "sha": "1c9f43281b8f216c5461fe9ac729afbade7724e4"
+    },
+    {
+      "path": "public/fonts/OFL-NotoSerifSC.txt",
+      "size": 4350,
+      "sha": "94d1bf7b52481343e2983fb7751e8b7abe1ea07b"
+    },
+    {
+      "path": "public/fonts/statement-serif.woff2",
+      "size": 2980,
+      "sha": "347775fd786b18ee749e53d414028c78cd4d0c84"
+    },
+    {
+      "path": "public/fonts/work-heavy.woff2",
+      "size": 4212,
+      "sha": "5e24d247b0dd8bd5d6a80338af127b528e4bf28c"
+    },
+    {
+      "path": "public/images/aerospace-events.webp",
+      "size": 423946,
+      "sha": "3247634c25002443c4d177032aaf81dc19445392"
+    },
+    {
+      "path": "public/images/aerospace-home.webp",
+      "size": 301876,
+      "sha": "25c0cd5ed24083652d65fbbdf3819f77f02b6a5f"
+    },
+    {
+      "path": "public/images/aerospace-profile.webp",
+      "size": 163500,
+      "sha": "ed53df6fdfc82561cebf2c50ea07c2bdaa2f86e0"
+    },
+    {
+      "path": "public/images/aerospace-reservation.webp",
+      "size": 201604,
+      "sha": "b6a0814233322668a151ee6605ba4c0a21767e43"
+    },
+    {
+      "path": "public/images/aerospace-tickets.webp",
+      "size": 198028,
+      "sha": "41d048418ecce015dde22ad25174906c1bf7c8ab"
+    },
+    {
+      "path": "public/images/arena-breakout-event.webp",
+      "size": 1160856,
+      "sha": "2ba5eb9623c42040ec92c0283d313ce9e7410765"
+    },
+    {
+      "path": "public/images/baizhangji-ai.webp",
+      "size": 214388,
+      "sha": "d9e4ea24abab10c98b6a551ee8c5fc4630f7b9eb"
+    },
+    {
+      "path": "public/images/baizhangji-home.webp",
+      "size": 364376,
+      "sha": "4f42a118c8142b9404f25312f65179e44227fbac"
+    },
+    {
+      "path": "public/images/baizhangji-map.webp",
+      "size": 320616,
+      "sha": "f9860b28ea9c5a086f364dd7b333c33d7e73f8e9"
+    },
+    {
+      "path": "public/images/baoben-paper-lamp.webp",
+      "size": 1811218,
+      "sha": "2118076520c1a341b97b44a33a35db28a77a1778"
+    },
+    {
+      "path": "public/images/corporate-culture-wall.webp",
+      "size": 598382,
+      "sha": "94df01876ed980dde716b91a839a97509670e7a2"
+    },
+    {
+      "path": "public/images/cover-brand-ersha.webp",
+      "size": 70076,
+      "sha": "d7004489c0af62bbb2978f9f7fb98bda35048d12"
+    },
+    {
+      "path": "public/images/cover-game-star-season.webp",
+      "size": 250178,
+      "sha": "2010b39a2cc0f11d8ed32f5484998da7b939edc9"
+    },
+    {
+      "path": "public/images/cover-illustration.webp",
+      "size": 274592,
+      "sha": "1a00d2611f0d8f00d0df5c9c11d1f6ee2bfac896"
+    },
+    {
+      "path": "public/images/cover-museum-ui.webp",
+      "size": 154464,
+      "sha": "047ca6db905e91f6bb3adfc97153feb235971a0b"
+    },
+    {
+      "path": "public/images/cover-ui-museum-home.webp",
+      "size": 179966,
+      "sha": "f78152f534010c38cd250f8c7fea04dfec2e3587"
+    },
+    {
+      "path": "public/images/doudizhu-banner-01.webp",
+      "size": 227622,
+      "sha": "69f19325371dc1f0c1f5cf7002f0cea93080b1f8"
+    },
+    {
+      "path": "public/images/doudizhu-banner-02.webp",
+      "size": 198598,
+      "sha": "6085bcba3d456026917fea8dbaf5e4a758e1a0c5"
+    },
+    {
+      "path": "public/images/doudizhu-banner-03.webp",
+      "size": 164270,
+      "sha": "080b3b7a38fc7c69b09b9a427fdbd6e4d68637b1"
+    },
+    {
+      "path": "public/images/doudizhu-banner-04.webp",
+      "size": 161394,
+      "sha": "f0eca97dd5fc00fcacc4d7edc6eecf2574f07e07"
+    },
+    {
+      "path": "public/images/flower-handcraft-series.webp",
+      "size": 804700,
+      "sha": "713f3cb815d6ef21766db68500aab0035e9eb082"
+    },
+    {
+      "path": "public/images/hangzhou-museum-plush.webp",
+      "size": 1092100,
+      "sha": "09c74a1e6487e85cf51a3bcf4bf9e5f2e0a31204"
+    },
+    {
+      "path": "public/images/hengshan-beads-packaging.webp",
+      "size": 216984,
+      "sha": "bd95f8ed13615f5329ff9fd2a9289069c4f19b12"
+    },
+    {
+      "path": "public/images/hengshan-beads-poster.webp",
+      "size": 1184992,
+      "sha": "0f5d544b44a80eadee2fedf7b4928a6963668a3f"
+    },
+    {
+      "path": "public/images/hengshan-beads-scene.webp",
+      "size": 251468,
+      "sha": "9cd94506bf32d20bd1ceef4517edfcd1ae61fc75"
+    },
+    {
+      "path": "public/images/hengshan-nfc-assistant.webp",
+      "size": 261898,
+      "sha": "ae00925cc8996a534688b70229a9d01dc9455f5b"
+    },
+    {
+      "path": "public/images/hengshan-nfc-route.webp",
+      "size": 398206,
+      "sha": "6b27d5bac6fc16559b9a250fb2f3aa4d7b7a9c25"
+    },
+    {
+      "path": "public/images/hengshan-paper-lamp-poster.webp",
+      "size": 1315146,
+      "sha": "8ca564f1e99d59f970377b728ec343b40df37472"
+    },
+    {
+      "path": "public/images/hengshan-paper-lamp-product.webp",
+      "size": 499556,
+      "sha": "ec42f212f6949e26d7d2a8449f90f6be0323fbc7"
+    },
+    {
+      "path": "public/images/hengshan-paper-lamp-scene.webp",
+      "size": 304798,
+      "sha": "ca24d2a65dbe965776c7bfe154c7ceffcd6f7430"
+    },
+    {
+      "path": "public/images/jinhua-sanwang-cups-display.webp",
+      "size": 170716,
+      "sha": "30ec3655881e04c0d453bd3a8f861237c0ff1ffb"
+    },
+    {
+      "path": "public/images/jinhua-sanwang-cups.webp",
+      "size": 149602,
+      "sha": "86fa97b8843e70d93fc3a0ceb711e23ef65dd462"
+    },
+    {
+      "path": "public/images/lububu-blind-box.webp",
+      "size": 1034166,
+      "sha": "2b2b1f1a05008736dac79bb55d143d595d8f2b11"
+    },
+    {
+      "path": "public/images/material-stars-transparent.png",
+      "size": 481154,
+      "sha": "28b1ac150b6a17da978edba4036290c1b8d931ea"
+    },
+    {
+      "path": "public/images/miao-daren-blind-box.webp",
+      "size": 1669004,
+      "sha": "82b5b003ff6d76d0dc15862f924d1569efc5ce4d"
+    },
+    {
+      "path": "public/images/museum-handbook-01.webp",
+      "size": 540628,
+      "sha": "9c4fbb6684ee081eb76a79eb97136fc33e447caf"
+    },
+    {
+      "path": "public/images/museum-handbook-02.webp",
+      "size": 236692,
+      "sha": "c11c771b166189a85cb715584c4787ee0bc0dd2b"
+    },
+    {
+      "path": "public/images/museum-store-categories.webp",
+      "size": 697988,
+      "sha": "b3ba2ea2ab87e86f29e16e25a241a1081e9abfef"
+    },
+    {
+      "path": "public/images/museum-store-home.webp",
+      "size": 716740,
+      "sha": "5e500ff5781131407325c65550219edb0496ab42"
+    },
+    {
+      "path": "public/images/museum-store-profile.webp",
+      "size": 582592,
+      "sha": "c6926dd3a58baf2092da63beb9fc9f9f29a5345b"
+    },
+    {
+      "path": "public/images/ninja-banner-01.webp",
+      "size": 287716,
+      "sha": "ad195537ab1e17e8db8dc7ed31724e6e909be346"
+    },
+    {
+      "path": "public/images/ninja-banner-02.webp",
+      "size": 354590,
+      "sha": "8597c9be9a2fdb3aa34d9013626a564a5e02b4f6"
+    },
+    {
+      "path": "public/images/ninja-banner-03.webp",
+      "size": 386846,
+      "sha": "2eaadd5bceb7668eeef610e9fde7b09ee5e37a91"
+    },
+    {
+      "path": "public/images/player-meetup-badge.webp",
+      "size": 275306,
+      "sha": "cb7cdd8ae119a5667cafd5f49662ce00303e761a"
+    },
+    {
+      "path": "public/images/player-meetup-banner.webp",
+      "size": 217184,
+      "sha": "85e6759722c649d1df792e808f821823b6df15a3"
+    },
+    {
+      "path": "public/images/player-meetup-keyvisual.webp",
+      "size": 409086,
+      "sha": "bc845d7f074cc1bbc81e127a5178a91aadff4086"
+    },
+    {
+      "path": "public/images/player-meetup-ticket.webp",
+      "size": 310034,
+      "sha": "abd51c8143d6f6138b2ed4e4960f474c50eeced3"
+    },
+    {
+      "path": "public/images/portfolio-dianhun-culture.webp",
+      "size": 841274,
+      "sha": "81af1634b68d2e816b23ac14e03d0933b6a11696"
+    },
+    {
+      "path": "public/images/portfolio-dianhun-souvenir.webp",
+      "size": 443088,
+      "sha": "65cfa8307b751c7c19112c19b1d402bf9052845d"
+    },
+    {
+      "path": "public/images/portfolio-ersha-cover.webp",
+      "size": 161430,
+      "sha": "561ffc65e7c02f709d532a3504dc93acc0ae48e1"
+    },
+    {
+      "path": "public/images/portfolio-ersha-main.webp",
+      "size": 1726696,
+      "sha": "b3ba55e67ac0c180e9c767a4a6ec1594c60c42ef"
+    },
+    {
+      "path": "public/images/portfolio-guardians.webp",
+      "size": 2135038,
+      "sha": "2bf38d14432b8e0dc1bc1a395140565cf8ffb81f"
+    },
+    {
+      "path": "public/images/portfolio-huanshang-01.webp",
+      "size": 1330712,
+      "sha": "123ea9c987d77160f51b1b580a2e069bc1f5d59e"
+    },
+    {
+      "path": "public/images/portfolio-huanshang-02.webp",
+      "size": 1798108,
+      "sha": "90c65ae4b1e415d2d1034ea2f94380f728cd78f3"
+    },
+    {
+      "path": "public/images/portfolio-shanxi.webp",
+      "size": 886714,
+      "sha": "b1b3c7e9b5aab1797582906aaa507642b7b850e5"
+    },
+    {
+      "path": "public/images/portfolio-star-season.webp",
+      "size": 7043486,
+      "sha": "2251441c24cd429ee9dee634606de14fcb3044a7"
+    },
+    {
+      "path": "public/images/portrait-ma-lu-studio.webp",
+      "size": 188044,
+      "sha": "2a276950f64fd0a35427eb61ff7c72676973af54"
+    },
+    {
+      "path": "public/images/portrait-ma-lu.webp",
+      "size": 471076,
+      "sha": "a3421aae1ff892d01cd2351e072bd3d1357e6d65"
+    },
+    {
+      "path": "public/images/project-esports.svg",
+      "size": 4674,
+      "sha": "36662c576e5c669b4ca3d37bef44b4f058f24765"
+    },
+    {
+      "path": "public/images/project-hengshan.svg",
+      "size": 6678,
+      "sha": "613d7953427a190b009b6125c4435675b6d20e0d"
+    },
+    {
+      "path": "public/images/project-museum.svg",
+      "size": 7953,
+      "sha": "149430b5709c6eae72cdbc451534eae651add8d4"
+    },
+    {
+      "path": "public/images/thumb-aerospace.webp",
+      "size": 38080,
+      "sha": "e16fa4a027eef61b9a0f44489a1606dc784852ea"
+    },
+    {
+      "path": "public/images/thumb-arena-breakout.webp",
+      "size": 27904,
+      "sha": "e02c8b94fa16787494fb4e80654ee539697bcb88"
+    },
+    {
+      "path": "public/images/thumb-baizhangji.webp",
+      "size": 40968,
+      "sha": "589fa8fb31e724fc2bde5338b17525a87e9a492c"
+    },
+    {
+      "path": "public/images/thumb-baoben-paper-lamp.webp",
+      "size": 53500,
+      "sha": "6e64c0906225e69eebf16b9388e33b5bad0a0e75"
+    },
+    {
+      "path": "public/images/thumb-culture-wall.webp",
+      "size": 72736,
+      "sha": "db32ee08cf08f8a969d3e7b313cd099ae77fca2c"
+    },
+    {
+      "path": "public/images/thumb-doudizhu.webp",
+      "size": 75912,
+      "sha": "b307372a3eeabedeb2dffa6ba065c546f347b1e2"
+    },
+    {
+      "path": "public/images/thumb-flower-handcraft-series.webp",
+      "size": 38614,
+      "sha": "ab26233d96b46c6a5d5d540845173f5b4ef4200f"
+    },
+    {
+      "path": "public/images/thumb-hangzhou-museum-plush.webp",
+      "size": 45836,
+      "sha": "3ca8d04c31a50f5c158d95b397d565880634f53f"
+    },
+    {
+      "path": "public/images/thumb-hengshan-beads.webp",
+      "size": 44974,
+      "sha": "8d464f65d8495babdb74e05a3a16781b8711b4af"
+    },
+    {
+      "path": "public/images/thumb-jinhua-sanwang-cups-display.webp",
+      "size": 27016,
+      "sha": "fd8e1f4dfd23db5dc41285969b9e078c4519d063"
+    },
+    {
+      "path": "public/images/thumb-jinhua-sanwang-cups.webp",
+      "size": 21886,
+      "sha": "e6d6347f5ec0df485feaeb1d40a5b6f6bb6c6869"
+    },
+    {
+      "path": "public/images/thumb-lububu-blind-box.webp",
+      "size": 68684,
+      "sha": "4557432783ee27f1412572572737be2a4bed8f5d"
+    },
+    {
+      "path": "public/images/thumb-miao-daren-blind-box.webp",
+      "size": 71534,
+      "sha": "37a57392b542008bf5e8efa48815b2e0487ded51"
+    },
+    {
+      "path": "public/images/thumb-museum-handbook.webp",
+      "size": 33922,
+      "sha": "74600c55febe28f30cf8b4b1bb35f59fcad2407b"
+    },
+    {
+      "path": "public/images/thumb-museum-store.webp",
+      "size": 51926,
+      "sha": "9a080e6060fb1afd0dd57ee6126a788f4c2e3180"
+    },
+    {
+      "path": "public/images/thumb-ninja.webp",
+      "size": 42786,
+      "sha": "5994effca3475ec3e5568ce68ababde6f7ef230a"
+    },
+    {
+      "path": "public/images/thumb-paper-lamp.webp",
+      "size": 46516,
+      "sha": "529fb05c2cafc161d4d0c967c61eb99b96690aef"
+    },
+    {
+      "path": "public/images/thumb-player-meetup.webp",
+      "size": 72502,
+      "sha": "3a33ab6f12c606c7816a379051cb266ad903eee3"
+    },
+    {
+      "path": "public/images/thumb-portfolio-dianhun.webp",
+      "size": 23944,
+      "sha": "40752b0dc7d53699cb005cb5ff723d3caf36df6c"
+    },
+    {
+      "path": "public/images/thumb-portfolio-ersha.webp",
+      "size": 20486,
+      "sha": "b84c7c63ef13c071ef873796995b806c313b5744"
+    },
+    {
+      "path": "public/images/thumb-portfolio-guardians.webp",
+      "size": 36306,
+      "sha": "dcc3a6b6b2f731ad0caa3c107eedce9bb9f38e85"
+    },
+    {
+      "path": "public/images/thumb-portfolio-huanshang.webp",
+      "size": 54304,
+      "sha": "c7a90d7e29711e7edbad87b16a58129dff0f2445"
+    },
+    {
+      "path": "public/images/thumb-portfolio-shanxi.webp",
+      "size": 58028,
+      "sha": "7ea21b61d4101f5d2fc7dc0029edfb302ce4b499"
+    },
+    {
+      "path": "public/images/thumb-portfolio-star-season.webp",
+      "size": 67868,
+      "sha": "0ce2652c115e68dfc01da22d3e87ba5bf5a115cb"
+    },
+    {
+      "path": "public/images/thumb-wayfinding.webp",
+      "size": 25154,
+      "sha": "951ef0d97dbe9494dae77cf82612d50f5b2610de"
+    },
+    {
+      "path": "public/images/thumb-yuewanwu.webp",
+      "size": 21216,
+      "sha": "3acfd2587f5f320c402f7384ba62c9b0af960db1"
+    },
+    {
+      "path": "public/images/wayfinding-application-01.webp",
+      "size": 175908,
+      "sha": "e6f274f0c043f2e5092f839c1812ecdfce5fefba"
+    },
+    {
+      "path": "public/images/wayfinding-application-02.webp",
+      "size": 101684,
+      "sha": "934661516bb4870fefcd8259ce15141d75012e67"
+    },
+    {
+      "path": "public/images/wayfinding-overview.webp",
+      "size": 119142,
+      "sha": "74b935a2d6cc8d0e0d75a73c4296e3db13ba9235"
+    },
+    {
+      "path": "public/images/yuewanwu-card.webp",
+      "size": 274816,
+      "sha": "50220979c007c6f05a51435132f045b77e649df5"
+    },
+    {
+      "path": "public/images/yuewanwu-chat.webp",
+      "size": 198100,
+      "sha": "151d4484d23a9ed0746788fe9a223b9667bd0131"
+    },
+    {
+      "path": "public/images/yuewanwu-editor.webp",
+      "size": 130776,
+      "sha": "8dbd41857dca050fd36f9172e3b9baa7125913ff"
+    },
+    {
+      "path": "public/videos/xuankong-paper-lamp.mp4",
+      "size": 5633394,
+      "sha": "46abf0d9876425a9161faf636a8dab7fb94d1446"
+    }
+  ]
+}
+

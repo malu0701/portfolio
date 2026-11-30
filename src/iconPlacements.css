@@ -1,0 +1,43 @@
+.brand .brand-material-star {
+  --material-star-size: 44px;
+  margin-inline: -5px -4px;
+}
+
+.contact footer .brand-material-star { --material-star-size: 34px; }
+.contact .contact-material-star { --material-star-size: 24px; margin-inline-start: -3px; }
+.about-meta .location-material-star { --material-star-size: 20px; margin: -4px -3px; }
+
+.portrait-mark .profile-material-star {
+  --material-star-size: 66px;
+  display: inline-block;
+  margin: -8px;
+}
+
+.cap-top .capability-material-star {
+  --material-star-size: 86px;
+  margin: -7px 0 -6px -8px;
+}
+
+.meetup-art > .meetup-material-star {
+  --material-star-size: clamp(36px, 6vw, 76px);
+  position: absolute;
+  top: 36%;
+  right: 29%;
+}
+
+.work-gallery-visual .meetup-art > .meetup-material-star {
+  --material-star-size: clamp(26px, 11cqi, 48px);
+  top: 8%;
+  right: 12%;
+}
+
+@media (max-width: 900px) {
+  .portrait-mark .profile-material-star { --material-star-size: 48px; }
+}
+
+@media (max-width: 600px) {
+  .brand .brand-material-star { --material-star-size: 36px; }
+  .portrait-mark .profile-material-star { --material-star-size: 38px; }
+  .cap-top .capability-material-star { --material-star-size: 65px; }
+  .dialog-image .meetup-art > .meetup-material-star { top: 16%; right: 11%; }
+}

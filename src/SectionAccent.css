@@ -1,0 +1,120 @@
+.section-accent {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  flex: none;
+  width: 176px;
+  height: 104px;
+  overflow: clip;
+  vertical-align: middle;
+  color: var(--accent);
+  pointer-events: none;
+  user-select: none;
+}
+
+.section-accent > :is(i, svg, .material-star) { position: absolute; }
+
+.section-accent-glow {
+  inset: 4px 16px 2px;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #c8828826, transparent 70%);
+}
+
+.section-accent-grid {
+  top: 12px;
+  right: 6px;
+  width: 43px;
+  height: 54px;
+  background: radial-gradient(circle, currentColor .8px, transparent 1px) 0 0 / 9px 9px;
+  opacity: .45;
+  mask-image: linear-gradient(135deg, #000, transparent 92%);
+}
+
+.section-accent-orbit {
+  top: 30px;
+  left: 12px;
+  width: 154px;
+  height: 42px;
+  border: 1px solid #e4b9b77a;
+  border-radius: 50%;
+  transform: rotate(-22deg);
+}
+
+.section-accent-orbit::after {
+  content: '';
+  position: absolute;
+  top: 7px;
+  right: 11px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.section-accent .section-accent-primary {
+  --material-star-size: 100px;
+  --accent-turn: 12deg;
+  top: 0;
+  left: 42px;
+  z-index: 2;
+  transform: rotate(var(--accent-turn));
+  filter: drop-shadow(0 8px 9px #0d0b1138);
+}
+
+.section-accent .section-accent-secondary {
+  --material-star-size: 30px;
+  bottom: 9px;
+  left: 6px;
+  z-index: 2;
+  transform: rotate(-18deg);
+}
+
+.section-accent-spark {
+  top: 13px;
+  left: 22px;
+  width: 14px;
+  height: 14px;
+  opacity: .85;
+}
+
+.section-accent--gallery .section-accent-primary { --accent-turn: -14deg; }
+.section-accent--gallery .section-accent-orbit { transform: rotate(18deg); }
+.section-accent--gallery .section-accent-grid { top: 44px; right: 3px; }
+.section-accent--gallery .section-accent-secondary { bottom: 1px; left: 14px; }
+.section-accent--gallery .section-accent-spark { top: 11px; left: 140px; }
+
+.section-accent--contact { width: 220px; height: 144px; }
+.section-accent--contact .section-accent-primary { --material-star-size: 120px; --accent-turn: 8deg; top: 8px; left: 60px; }
+.section-accent--contact .section-accent-secondary { --material-star-size: 38px; bottom: 12px; left: 17px; }
+.section-accent--contact .section-accent-orbit { top: 47px; left: 15px; width: 190px; height: 54px; }
+.section-accent--contact .section-accent-grid { top: 20px; right: 8px; width: 52px; height: 72px; }
+.section-accent--contact .section-accent-spark { top: 15px; left: 45px; width: 17px; height: 17px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .section-accent .section-accent-primary {
+    animation: section-accent-drift 5s ease-in-out 3;
+    animation-play-state: paused;
+  }
+  .section-accent[data-in-view='true'] .section-accent-primary { animation-play-state: running; }
+}
+
+@keyframes section-accent-drift {
+  0%, 100% { transform: translateY(0) rotate(var(--accent-turn)); }
+  50% { transform: translateY(-4px) rotate(calc(var(--accent-turn) + 4deg)); }
+}
+
+@media (max-width: 600px) {
+  .section-accent,
+  .section-accent--contact { width: 112px; height: 64px; }
+  .section-accent .section-accent-primary { --material-star-size: 64px; top: 0; left: 28px; }
+  .section-accent .section-accent-secondary { --material-star-size: 22px; bottom: 4px; left: 2px; }
+  .section-accent .section-accent-orbit { top: 19px; left: 6px; width: 100px; height: 25px; }
+  .section-accent .section-accent-grid { top: 9px; right: 1px; width: 28px; height: 36px; background-size: 7px 7px; }
+  .section-accent .section-accent-spark { top: 6px; left: 16px; width: 10px; height: 10px; }
+  .section-accent--gallery .section-accent-spark { left: 94px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-accent .section-accent-primary { animation: none; }
+}

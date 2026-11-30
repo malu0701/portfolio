@@ -1,0 +1,91 @@
+@font-face {
+  font-family: 'Portfolio Display';
+  src: url('/fonts/work-heavy.woff2') format('woff2');
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Portfolio Serif';
+  src: url('/fonts/statement-serif.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+.work-gallery-heading .work-display-title,
+.project-index-header .work-display-title {
+  width: fit-content;
+  font-family: 'Portfolio Display', 'Microsoft YaHei', sans-serif;
+  font-size: clamp(42px, 6vw, 94px);
+  font-weight: 900;
+  line-height: 1.16;
+  letter-spacing: -.075em;
+  padding-inline-end: .12em;
+  clip-path: polygon(0 0, 100% 0, 100% 74%, 96.2% 100%, 0 100%, 0 81%, 3% 72%, 0 72%);
+}
+
+.work-gallery-caption .work-category-title,
+.project-index-category .work-category-title {
+  font-family: 'Portfolio Display', 'Microsoft YaHei', sans-serif;
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: -.04em;
+}
+
+.project-index-category .work-category-title::after {
+  content: '';
+  display: block;
+  width: 1.35em;
+  height: 3px;
+  margin-top: .42em;
+  background: var(--glass-highlight);
+  transform: skewX(-32deg);
+  transform-origin: left;
+}
+
+.expertise-heading .design-statement {
+  font-family: 'Portfolio Serif', 'Songti SC', SimSun, serif;
+  font-size: clamp(32px, 5.4vw, 86px);
+  font-weight: 400;
+  line-height: 1.38;
+  letter-spacing: -.045em;
+  color: var(--text);
+}
+
+.design-statement-line { display: block; }
+.design-statement-line-shift { padding-inline-start: .65em; }
+
+.design-statement-emphasis {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  color: var(--text);
+}
+
+.design-statement-emphasis::before {
+  content: attr(data-echo) / '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  color: var(--glass-highlight);
+  opacity: .55;
+  filter: blur(.115em);
+  transform: translate(.09em, .15em);
+  pointer-events: none;
+}
+
+.design-statement-emphasis::after {
+  content: '';
+  position: absolute;
+  right: -.05em;
+  bottom: .02em;
+  width: 104%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--glass-highlight));
+  transform: skewX(-35deg);
+}
+
+@media (max-width: 600px) {
+  .expertise-heading .design-statement { font-size: clamp(24px, 7.25vw, 40px); }
+  .design-statement-line-shift { padding-inline-start: .12em; }
+}

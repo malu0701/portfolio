@@ -1,0 +1,32 @@
+.work-gallery-footer { justify-content: flex-end; }
+
+.work-gallery-progress-line {
+  width: 76px;
+  height: 1px;
+  background: var(--line);
+}
+
+.work-gallery-progress-line > i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.work-gallery[data-motion='true'] .work-gallery-footer {
+  min-height: calc(13px + 1.55em);
+}
+
+.work-gallery[data-orbit-visible='true'][data-settled='false'] .work-gallery-item {
+  will-change: transform;
+}
+
+.work-gallery[data-orbit-visible='true'][data-settled='false'] .work-gallery-backdrop {
+  will-change: opacity;
+}
+
+.work-gallery[data-orbit-visible='true'][data-settled='false'] .work-gallery-backdrop > span,
+.work-gallery[data-orbit-visible='true'][data-settled='false'] .work-gallery-progress-line > i {
+  will-change: transform;
+}

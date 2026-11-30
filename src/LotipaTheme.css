@@ -1,0 +1,239 @@
+@font-face {
+  font-family: 'Lotipa Montreal';
+  src: url('/fonts/lotipa/pp-neue-montreal-book.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lotipa Montreal';
+  src: url('/fonts/lotipa/pp-neue-montreal-bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lotipa Lowtype';
+  src: url('/fonts/lotipa/lowtype-sans.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+html[data-theme='lotipa'] {
+  --bg: #fff;
+  --bg-deep: #fff;
+  --panel: #fff;
+  --panel-raised: #f6f6f6;
+  --text: #1d1d1d;
+  --text-soft: #555;
+  --muted: #686868;
+  --line: #c2c2c2;
+  --line-strong: #8a8a8a;
+  --accent: #1d1d1d;
+  --on-accent: #fff;
+  --glass-highlight: #8a8a8a;
+  --glass-line: #c2c2c2;
+  --glass-red: linear-gradient(transparent, transparent);
+  --wrap: 1800px;
+  --site-nav-offset: 84px;
+  --lotipa-ease: cubic-bezier(.2,.7,.2,1);
+  color-scheme: light;
+  color: var(--text);
+  background: #fff;
+  font-family: 'Lotipa Montreal', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  font-size: 16px;
+}
+html[data-theme='lotipa'] body { background: #fff; color: #1d1d1d; }
+html[data-theme='lotipa'] .wrap { width: min(var(--wrap), calc(100% - 32px)); }
+html[data-theme='lotipa'] :is(a, button, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+html[data-theme='lotipa'] ::selection { background: #1d1d1d; color: #fff; }
+.lotipa-home { background: #fff; }
+.lotipa-home h2 { letter-spacing: -.04em; font-weight: 400; }
+.lotipa-home a { text-underline-offset: .2em; }
+.lotipa-home :is(a, button) { -webkit-tap-highlight-color: transparent; }
+.lotipa-home [data-lotipa-reveal] { transition: opacity 700ms var(--lotipa-ease), transform 700ms var(--lotipa-ease); }
+.lotipa-home [data-lotipa-armed='true']:not([data-lotipa-visible='true']) { opacity: 0; transform: translateY(18px); }
+
+.lotipa-header {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+  min-height: 66px;
+  padding: 8px 24px;
+  border-bottom: 1px solid #c2c2c2;
+  background: #fff;
+}
+.lotipa-brand { display: inline-flex; align-items: baseline; justify-self: start; gap: 12px; font-size: 21px; line-height: 1; }
+.lotipa-brand > span:last-child { font-size: 13px; letter-spacing: .02em; }
+.lotipa-navigation { display: flex; align-items: center; gap: clamp(20px, 3vw, 48px); }
+.lotipa-navigation a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; white-space: nowrap; transition: color 180ms ease; }
+.lotipa-navigation a:hover, .lotipa-navigation a[aria-current] { color: #8a8a8a; }
+.lotipa-pill { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 12px 24px; border: 1px solid #1d1d1d; border-radius: 999px; background: #fff; color: #1d1d1d; font-size: 16px; line-height: 1.4; transition: background 180ms ease, color 180ms ease, transform 120ms ease; }
+.lotipa-pill:hover { background: #1d1d1d; color: #fff; }
+.lotipa-pill:active { transform: scale(.97); }
+.lotipa-pill-solid { background: #1d1d1d; color: #fff; }
+.lotipa-pill-solid:hover { background: #fff; color: #1d1d1d; }
+.lotipa-header-contact { justify-self: end; min-height: 44px; padding: 9px 20px; font-size: 14px; }
+.lotipa-menu { display: none; min-height: 44px; padding: 8px 0 8px 12px; border: 0; background: transparent; font-size: 14px; }
+.lotipa-label { color: #686868; font-size: 14px; line-height: 1.6; }
+.lotipa-section-rail { display: flex; justify-content: space-between; gap: 24px; padding: 20px 16px; border-bottom: 1px solid #c2c2c2; color: #686868; font-size: 14px; line-height: 1.6; }
+.lotipa-section-rail > span:last-child { text-align: right; }
+.lotipa-text-link { display: inline; font-size: inherit; border-bottom: 1px solid #8a8a8a; padding-bottom: 3px; overflow-wrap: anywhere; }
+.lotipa-text-link:hover { border-color: #1d1d1d; }
+
+.lotipa-about { border-top: 1px solid #c2c2c2; scroll-margin-top: 66px; }
+.lotipa-about-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+.lotipa-about-grid > * { padding: clamp(24px, 3.4vw, 56px) 24px 56px; min-width: 0; }
+.lotipa-about-grid > * + * { border-left: 1px solid #c2c2c2; }
+.lotipa-about-heading h2 { margin: 35px 0; font-size: clamp(34px, 4vw, 68px); line-height: 1.2; }
+.lotipa-about-heading > p:last-child { max-width: 22ch; font-size: 18px; line-height: 1.85; color: #555; }
+.lotipa-portrait { margin: 0; }
+.lotipa-portrait img { width: 100%; height: auto; aspect-ratio: 1087/1447; object-fit: contain; object-position: center; }
+.lotipa-portrait figcaption { display: flex; justify-content: space-between; gap: 16px; margin-top: 16px; font-size: 14px; color: #686868; }
+.lotipa-about-copy > p { color: #555; font-size: 17px; line-height: 1.85; margin-bottom: 24px; text-wrap: pretty; }
+.lotipa-about-copy > a { display: inline-block; margin-top: 4px; font-size: 16px; }
+.lotipa-facts { margin: 38px 0 0; }
+.lotipa-facts > div { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 18px 0; border-top: 1px solid #c2c2c2; }
+.lotipa-facts dt { color: #686868; font-size: 14px; }
+.lotipa-facts dd { margin: 0; font-size: 30px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.lotipa-journey { display: grid; grid-template-columns: 1fr 2fr; border-top: 1px solid #c2c2c2; }
+.lotipa-journey > h3 { padding: 36px 24px; font-size: 28px; font-weight: 400; }
+.lotipa-journey > div { border-left: 1px solid #c2c2c2; }
+.lotipa-journey article { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 32px 24px; }
+.lotipa-journey article + article { border-top: 1px solid #c2c2c2; }
+.lotipa-journey time { font-size: 14px; font-variant-numeric: tabular-nums; color: #686868; }
+.lotipa-journey h4 { font-size: 20px; font-weight: 400; line-height: 1.5; }
+.lotipa-journey p { margin-top: 12px; font-size: 16px; line-height: 1.8; color: #686868; }
+
+.lotipa-home .work-gallery, .lotipa-home .work-gallery-stage { background: #fff; }
+.lotipa-home .work-gallery { border-top: 1px solid #c2c2c2; }
+.lotipa-home .work-gallery-inner { gap: clamp(24px, 3.5vw, 48px); }
+.lotipa-home .work-gallery[data-motion='true'] .work-gallery-inner { padding-top: 88px; padding-bottom: clamp(20px, 3svh, 40px); }
+.lotipa-home .work-gallery-header { padding-top: 0; border-top: 0; }
+.lotipa-home .work-gallery-heading > span { font-size: 14px; letter-spacing: 0; }
+.lotipa-home .work-gallery-heading .work-display-title { font-family: inherit; font-size: clamp(34px, 4.4vw, 62px); font-weight: 400; letter-spacing: -.04em; line-height: 1.15; padding: 0; clip-path: none; }
+.lotipa-home .work-gallery .section-accent { display: none; }
+.lotipa-home .work-gallery-backdrop { color: #1d1d1d; }
+.lotipa-home .work-gallery-backdrop > span { color: transparent; -webkit-text-stroke: 1px #d8d8d8; font-family: 'Lotipa Lowtype', sans-serif; font-weight: 400; }
+.lotipa-home .work-gallery-backdrop::after { border-color: #d8d8d8; }
+.lotipa-home .work-gallery-visual { border-radius: 22px; box-shadow: none; background: #f6f6f6; }
+.lotipa-home .work-gallery-visual-game { background: #26323a; }
+.lotipa-home .work-gallery-visual-branding { background: #f12943; }
+.lotipa-home .work-gallery-visual-ui { background: #a33b2c; }
+.lotipa-home :is(.work-gallery-visual-game, .work-gallery-visual-branding, .work-gallery-visual-ui) > img { object-fit: contain; }
+.lotipa-home .work-gallery-caption h3 { font-family: inherit; font-weight: 400; letter-spacing: -.025em; font-size: clamp(19px, 1.7vw, 26px); }
+.lotipa-home .work-gallery-type { color: #686868; font-size: 14px; }
+.lotipa-home .work-gallery-directory, .lotipa-home .work-gallery-skip { min-height: 44px; padding: 10px 20px; border: 1px solid #1d1d1d; border-radius: 999px; background: #fff; color: #1d1d1d; font-size: 14px; }
+.lotipa-home .work-gallery-directory:hover, .lotipa-home .work-gallery-skip:hover { background: #1d1d1d; color: #fff; }
+.lotipa-home .work-gallery-tools > :is(a,button) > span, .lotipa-home .work-gallery-open { display: none; }
+.lotipa-home .work-gallery-visual > img { transition: transform 700ms var(--lotipa-ease); }
+.lotipa-home .work-gallery[data-settled='true'] .work-gallery-card:hover .work-gallery-visual > img { transform: scale(1.025); }
+.lotipa-home .work-gallery-footer { font-size: 14px; }
+
+.lotipa-contact { border-top: 1px solid #c2c2c2; scroll-margin-top: 66px; overflow: hidden; }
+.lotipa-contact-heading { display: grid; grid-template-columns: 2fr 1fr; align-items: end; padding: 70px 24px 80px; }
+.lotipa-contact-heading h2 { font-size: clamp(76px, 10vw, 168px); line-height: .95; letter-spacing: -.06em; }
+.lotipa-contact-heading > div { padding-left: 24px; }
+.lotipa-contact-heading p { margin-bottom: 24px; font-size: 18px; line-height: 1.7; }
+.lotipa-contact-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-top: 1px solid #c2c2c2; border-bottom: 1px solid #c2c2c2; }
+.lotipa-contact-grid > div { min-width: 0; padding: 32px 24px 42px; font-size: 17px; line-height: 1.8; }
+.lotipa-contact-grid > div + div { border-left: 1px solid #c2c2c2; }
+.lotipa-contact-grid .lotipa-label { margin-bottom: 20px; }
+.lotipa-contact-grid > div > p:last-child { color: #555; }
+.lotipa-copy { display: block; min-height: 44px; padding: 8px 0; margin-top: 8px; font-size: 14px; color: #686868; background: transparent; border: 0; }
+.lotipa-copy:hover { color: #1d1d1d; text-decoration: underline; }
+.lotipa-footer-wordmark { display: block; position: relative; padding: .11em 16px .04em; font-family: 'Lotipa Lowtype', sans-serif; font-size: clamp(90px, 27vw, 500px); font-weight: 400; line-height: 1; letter-spacing: -.055em; white-space: nowrap; text-align: center; }
+.lotipa-footer-wordmark > span { display: inline-block; font-size: .28em; line-height: 1; margin-left: .12em; vertical-align: top; padding-top: .15em; }
+.lotipa-footer { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; align-items: center; padding: 22px 24px; border-top: 1px solid #c2c2c2; color: #686868; font-size: 14px; line-height: 1.6; }
+.lotipa-footer > :nth-child(2) { text-align: center; }
+.lotipa-footer > :last-child { text-align: right; }
+.lotipa-toast { position: fixed; z-index: 100; bottom: 24px; left: 50%; max-width: calc(100% - 32px); padding: 14px 22px; border-radius: 999px; background: #1d1d1d; color: #fff; font-size: 14px; opacity: 0; transform: translate(-50%, 16px); pointer-events: none; transition: opacity 200ms, transform 200ms; }
+.lotipa-toast.is-visible { opacity: 1; transform: translate(-50%,0); }
+
+html[data-theme='lotipa'] .project-page { background: #fff; }
+html[data-theme='lotipa'] .project-page-header { background: #fff; backdrop-filter: none; }
+html[data-theme='lotipa'] .project-page-header .brand-material-star { display: none; }
+html[data-theme='lotipa'] .project-page .section-accent { display: none; }
+html[data-theme='lotipa'] .project-page-intro h1 { font-weight: 400; }
+html[data-theme='lotipa'] .project-page-category { color: #686868; }
+html[data-theme='lotipa'] .project-page-figure, html[data-theme='lotipa'] .project-page-media { border-radius: 0; }
+html[data-theme='lotipa'] .page-back-top { color: #1d1d1d; border: 1px solid #1d1d1d; border-radius: 999px; background: #fff; box-shadow: none; }
+html[data-theme='lotipa'] .page-back-top:hover { color: #fff; background: #1d1d1d; }
+html[data-theme='lotipa'] .page-reading-progress { height: 1px; }
+html[data-theme='lotipa'] .image-preview { border-radius: 0; }
+html[data-theme='lotipa'] .image-preview-scroll { background: #f3f3f3; }
+
+@media (min-width: 1000px) and (max-height: 800px) {
+  .lotipa-home .work-gallery[data-motion='true'] .work-gallery-heading .work-display-title { font-size: 38px; }
+  .lotipa-home .work-gallery[data-motion='true'] .work-gallery-caption h3 { font-size: 19px; }
+  .lotipa-home .work-gallery[data-motion='true'] .work-gallery-type { font-size: 13px; }
+}
+@media (max-width: 1000px) {
+  .lotipa-header { gap: 16px; padding-inline: 16px; }
+  .lotipa-navigation { gap: 20px; }
+  .lotipa-brand > span:last-child { display: none; }
+  .lotipa-about-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .lotipa-about-copy { grid-column: 1/-1; border-left: 0 !important; border-top: 1px solid #c2c2c2; }
+  .lotipa-about-copy > p { max-width: 65ch; }
+  .lotipa-facts { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+  .lotipa-facts > div { display: block; }
+  .lotipa-facts dd { margin-top: 14px; }
+  .lotipa-journey { grid-template-columns: 1fr; }
+  .lotipa-journey > h3 { padding-block: 26px; }
+  .lotipa-journey > div { border-left: 0; border-top: 1px solid #c2c2c2; }
+  .lotipa-contact-heading { grid-template-columns: 1.4fr 1fr; }
+  .lotipa-contact-heading h2 { font-size: clamp(70px,11vw,120px); }
+  .lotipa-contact-grid > div { padding-inline: 16px; font-size: 16px; }
+}
+@media (max-width: 760px) {
+  .lotipa-header { grid-template-columns: 1fr auto auto; min-height: 64px; gap: 12px; }
+  .lotipa-brand { font-size: 20px; }
+  .lotipa-header-contact { min-height: 42px; padding: 9px 15px; }
+  .lotipa-menu { display: block; }
+  .lotipa-navigation { display: none; }
+  .lotipa-navigation.is-open { display: flex; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 16px 20px; border-bottom: 1px solid #c2c2c2; background: #fff; }
+  .lotipa-navigation.is-open a { min-height: 52px; border-bottom: 1px solid #e2e2e2; font-size: 16px; }
+  .lotipa-section-rail { padding-block: 16px; gap: 16px; }
+  .lotipa-section-rail > span:last-child { max-width: 48%; font-size: 13px; }
+  .lotipa-home .work-gallery-inner { padding-block: 42px; }
+  .lotipa-home .work-gallery-header { align-items: start; flex-wrap: wrap; }
+  .lotipa-home .work-gallery-heading .work-display-title { font-size: 34px; white-space: normal; }
+  .lotipa-home .work-gallery-tools { justify-content: start; }
+  .lotipa-home .work-gallery-grid { width: 100%; }
+  .lotipa-home .work-gallery-caption h3 { font-size: 22px; }
+  .lotipa-about-grid { grid-template-columns: 1fr; }
+  .lotipa-about-grid > * { padding: 32px 16px; }
+  .lotipa-about-grid > * + * { border-left: 0; border-top: 1px solid #c2c2c2; }
+  .lotipa-about-heading h2 { margin-block: 24px; font-size: 48px; }
+  .lotipa-portrait { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; align-items: end; }
+  .lotipa-portrait figcaption { display: flex; flex-direction: column; font-size: 14px; line-height: 1.7; }
+  .lotipa-about-copy > p { font-size: 16px; }
+  .lotipa-facts { gap: 14px; margin-top: 28px; }
+  .lotipa-facts dt { font-size: 13px; }
+  .lotipa-facts dd { font-size: 28px; }
+  .lotipa-journey > h3 { padding: 24px 16px; }
+  .lotipa-journey article { grid-template-columns: 1fr; gap: 12px; padding: 24px 16px; }
+  .lotipa-journey h4 { font-size: 18px; }
+  .lotipa-contact-heading { grid-template-columns: 1fr; gap: 30px; padding: 48px 16px; }
+  .lotipa-contact-heading h2 { font-size: clamp(70px,17vw,120px); }
+  .lotipa-contact-heading > div { padding: 0; }
+  .lotipa-contact-heading p { font-size: 17px; }
+  .lotipa-contact-grid { grid-template-columns: 1fr; }
+  .lotipa-contact-grid > div { padding: 26px 16px; }
+  .lotipa-contact-grid > div + div { border-left: 0; border-top: 1px solid #c2c2c2; }
+  .lotipa-contact-grid .lotipa-label { margin-bottom: 12px; }
+  .lotipa-footer-wordmark { padding-block: .2em .12em; }
+  .lotipa-footer { grid-template-columns: 1fr auto; gap: 12px; padding: 20px 16px; font-size: 13px; }
+  .lotipa-footer > :nth-child(2) { grid-column: 1/-1; grid-row: 2; text-align: left; }
+  .lotipa-footer > :last-child { grid-column: 2; grid-row: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme='lotipa'] { scroll-behavior: auto; }
+  .lotipa-home [data-lotipa-armed='true']:not([data-lotipa-visible='true']) { opacity: 1; transform: none; }
+  .lotipa-home .work-gallery-card:hover .work-gallery-visual > img { transform: none !important; }
+}
