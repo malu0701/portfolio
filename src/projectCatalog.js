@@ -152,6 +152,15 @@ const categoryContent = [
         imageHeight: 7250,
       },
       {
+        id: 'xuzhou-museum-paper-lamp',
+        title: '徐州博物馆纸雕灯设计',
+        thumbnail: '/images/thumb-xuzhou-museum-paper-lamp.webp',
+        image: '/images/xuzhou-museum-paper-lamp.webp',
+        imageAlt: '徐州博物馆「馆藏之光」多层纸雕灯，展示亮灯时的馆舍与松枝、可撕日历和烫金礼盒',
+        imageWidth: 2480,
+        imageHeight: 9801,
+      },
+      {
         id: 'jinhua-sanwang-cups',
         title: '金华市博物馆（八咏楼三望杯）',
         thumbnail: '/images/thumb-jinhua-sanwang-cups-display.webp',

@@ -7,6 +7,16 @@
       "sha": "13bbf9f31b7da58bf2ec4f2de2913b355b645c74"
     },
     {
+      "path": "public/fonts/OFL-NotoSansSC.txt",
+      "size": 4388,
+      "sha": "1c9f43281b8f216c5461fe9ac729afbade7724e4"
+    },
+    {
+      "path": "public/fonts/OFL-NotoSerifSC.txt",
+      "size": 4350,
+      "sha": "94d1bf7b52481343e2983fb7751e8b7abe1ea07b"
+    },
+    {
       "path": "public/fonts/lotipa/lowtype-sans.woff2",
       "size": 10056,
       "sha": "ad2384e5b431168e31557d2cbc0802e797cfb355"
@@ -20,16 +30,6 @@
       "path": "public/fonts/lotipa/pp-neue-montreal-book.woff2",
       "size": 50840,
       "sha": "7cb27bc3ad364ef9cb2ea8905d1884fdca099bb7"
-    },
-    {
-      "path": "public/fonts/OFL-NotoSansSC.txt",
-      "size": 4388,
-      "sha": "1c9f43281b8f216c5461fe9ac729afbade7724e4"
-    },
-    {
-      "path": "public/fonts/OFL-NotoSerifSC.txt",
-      "size": 4350,
-      "sha": "94d1bf7b52481343e2983fb7751e8b7abe1ea07b"
     },
     {
       "path": "public/fonts/statement-serif.woff2",
@@ -510,6 +510,16 @@
       "path": "public/videos/xuankong-paper-lamp.mp4",
       "size": 5633394,
       "sha": "46abf0d9876425a9161faf636a8dab7fb94d1446"
+    },
+    {
+      "path": "public/images/thumb-xuzhou-museum-paper-lamp.webp",
+      "size": 63376,
+      "sha": "54500376e5a5a86bea1b2f431eae030d35efd7b8"
+    },
+    {
+      "path": "public/images/xuzhou-museum-paper-lamp.webp",
+      "size": 2633390,
+      "sha": "3c382a7aa660c2ef34491865d1d0c3e55e764b7e"
     }
   ]
 }

@@ -23,7 +23,7 @@ npm run preview
 
 推送到 `main` 后，GitHub Actions 会自动构建并部署网站。仓库的 Settings → Pages 发布来源使用 GitHub Actions。
 
-全部 102 个原始图片、字体和视频以确定性压缩包的分片保存在仓库的 `media-archive/` 中。发布时从这些本地分片恢复完整素材，不依赖其他网站下载。恢复程序依次校验分片和完整压缩包的 SHA256，再校验每个原始文件的 Git Blob SHA1；最终网站包含完整媒体文件。
+共 104 份图片、字体和视频以确定性压缩包的分片保存在仓库的 `media-archive/` 中。发布时从这些本地分片恢复完整素材，不依赖其他网站下载。恢复程序依次校验分片和完整压缩包的 SHA256，再校验每个原始文件的 Git Blob SHA1；最终网站包含完整媒体文件。
 
 预期网址：<https://malu0701.github.io/portfolio/>
 
